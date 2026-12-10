@@ -25,7 +25,8 @@ export interface GameCode {
 // 2026-11-08: Beebom (modified 11-02), UrGameTips (11-06) and Destructoid (11-06) still list the same four active codes; no change.
 // 2026-11-09: sorryforrestarting added at the top. UrGameTips + Destructoid (re-checked live) both list it active/new with the same reward; patrol report says Beebom does too.
 // 2026-11-17: Beebom (updated 11-08) still lists the same five active codes. UrGameTips shows no active list (but doesn't mark the Halloween codes expired), Destructoid blocked; no change.
-export const LAST_VERIFIED = "2026-11-17";
+// 2026-12-10: Beebom (updated 12-01, live re-check) still lists the same five active codes; UrGameTips says checked in December but shows no list. No change.
+export const LAST_VERIFIED = "2026-12-10";
 // 2026-10-11: Roblox games API for universeId 7613921865 — 803.8M visits;
 // game updated 2026-10-09 (the build that carried this batch).
 export const GAME_VISITS = "806M+"; // live visits, for milestone context (Roblox API, universeId 7613921865)
