@@ -30,11 +30,17 @@ export interface GameCode {
 export const LAST_VERIFIED = "2026-12-24";
 // 2026-10-11: Roblox games API for universeId 7613921865 — 803.8M visits;
 // game updated 2026-10-09 (the build that carried this batch).
-export const GAME_VISITS = "806M+"; // live visits, for milestone context (Roblox API, universeId 7613921865)
+export const GAME_VISITS = "821M+"; // live visits, for milestone context (Roblox API, universeId 7613921865)
 export const NEXT_MILESTONE_HINT =
-  "The 800M-visit milestone has passed (806M) — the batch-rotation pattern means the next code drop is likely tied to a 900M milestone or the next update.";
+  "Anime Expeditions has passed 821 million visits. There's no confirmed visit target for the next code.";
 
 export const codes: GameCode[] = [
+  // TryHardGuides (Dec 23) gives the reward. Winter Update video uses all caps.
+  {
+    code: "Winterbreak",
+    reward: "150 Trait Rerolls (try WINTERBREAK if Winterbreak fails)",
+    status: "active",
+  },
   {
     code: "sorryforrestarting",
     reward: "100x Trait Crystal + 2,500x Gems",
