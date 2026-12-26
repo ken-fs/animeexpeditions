@@ -27,7 +27,7 @@ export interface GameCode {
 // 2026-11-17: Beebom (updated 11-08) still lists the same five active codes. UrGameTips shows no active list (but doesn't mark the Halloween codes expired), Destructoid blocked; no change.
 // 2026-12-10: Beebom (updated 12-01, live re-check) still lists the same five active codes; UrGameTips says checked in December but shows no list. No change.
 // 2026-12-11: Beebom (checked 12-01) still lists the same five active codes; UrGameTips shows no active list, Destructoid blocked by Cloudflare. No change.
-export const LAST_VERIFIED = "2026-12-24";
+export const LAST_VERIFIED = "2026-12-26";
 // 2026-10-11: Roblox games API for universeId 7613921865 — 803.8M visits;
 // game updated 2026-10-09 (the build that carried this batch).
 export const GAME_VISITS = "821M+"; // live visits, for milestone context (Roblox API, universeId 7613921865)
@@ -35,10 +35,10 @@ export const NEXT_MILESTONE_HINT =
   "Anime Expeditions has passed 821 million visits. There's no confirmed visit target for the next code.";
 
 export const codes: GameCode[] = [
-  // TryHardGuides (Dec 23) gives the reward. Winter Update video uses all caps.
+  // Beebom (Dec 25) and UrGameTips (Dec 23) list 150 Trait Crystals. Winter Update video uses all caps.
   {
     code: "Winterbreak",
-    reward: "150 Trait Rerolls (try WINTERBREAK if Winterbreak fails)",
+    reward: "150 Trait Crystals (try WINTERBREAK if Winterbreak fails)",
     status: "active",
   },
   {
