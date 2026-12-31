@@ -7,7 +7,7 @@
 
 import type { Locale } from "./i18n";
 
-export const UPDATES_VERIFIED = "2026-11-17";
+export const UPDATES_VERIFIED = "2026-12-31";
 
 export interface GameUpdate {
   version: string; // e.g. "Update 1.0"
@@ -19,6 +19,16 @@ export interface GameUpdate {
 }
 
 export const updates: GameUpdate[] = [
+  {
+    version: "Update 6.0",
+    title: "Winter",
+    date: "Live as of Dec 31, 2026",
+    status: "verified",
+    highlights: [
+      "Roblox lists Update 6.0 as live. The game description doesn't list the patch changes.",
+      "Try Winterbreak for 150 Trait Crystals.",
+    ],
+  },
   {
     version: "Halloween event",
     title: "Candy Corns",
