@@ -26,6 +26,8 @@ export const updates: GameUpdate[] = [
     status: "verified",
     highlights: [
       "Roblox lists Update 6.0 as live. The game description doesn't list the patch changes.",
+      "Use staygoldsunshine for 500 Snowflakes and 50 Trait Crystals.",
+      "winterishere and letitsnow each give you 100 Trait Crystals.",
       "Try Winterbreak for 150 Trait Crystals.",
     ],
   },

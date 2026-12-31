@@ -35,6 +35,22 @@ export const NEXT_MILESTONE_HINT =
   "Anime Expeditions has passed 821 million visits. There's no confirmed visit target for the next code.";
 
 export const codes: GameCode[] = [
+  // Beebom + UrGameTips (Dec 31) agree on all three Winter codes and rewards.
+  {
+    code: "winterishere",
+    reward: "100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls",
+    status: "active",
+  },
+  {
+    code: "letitsnow",
+    reward: "100 Trait Crystals",
+    status: "active",
+  },
+  {
+    code: "staygoldsunshine",
+    reward: "500 Snowflakes and 50 Trait Crystals",
+    status: "active",
+  },
   // Beebom + UrGameTips (Dec 28) agree on the code and reward.
   {
     code: "animeexpectations",
